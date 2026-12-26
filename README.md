@@ -51,6 +51,6 @@ node -e 'fetch("http://localhost:3000/leads",{method:"POST",headers:{"Content-Ty
 Lead processed: dealId=42, phone=+7******4567
 ```
 
-## Видео-демо (60–75 секунд)
+## Видео-демо
 
 https://github.com/user-attachments/assets/3c775090-02bb-4f1f-a7f3-d9f09298ab90
